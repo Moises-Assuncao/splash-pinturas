@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 
 /** Texto padrão para tudo que ainda falta definir com o cliente. Procure por <Ph /> ou "campo a inserir". */
-export const PH = "campo a inserir";
+export const PH = "100";
 
 export const site = {
   name: "Splash Pinturas",
