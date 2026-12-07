@@ -39,7 +39,7 @@ export default function Hero() {
         <h1><span>Sua parede</span><span className="c1">com mais cor,</span><span className="c2">acabamento</span><span>de verdade.</span></h1>
         <p className="lead">Pintura interna e externa, residencial, comercial e industrial. Texturas, grafiato e efeitos decorativos, com preparação de parede incluída.</p>
         <div className="acts"><a className="btn" href="#orcamento"><WhatsAppIcon />Peça seu orçamento</a><span className="hint">Toque na tela e solte um respingo.</span></div>
-        <div className="hs"><div><b>3</b><span>tipos de obra</span></div><div><b>Interna e externa</b><span>pintura completa</span></div><div><b><Ph /></b><span>garantia do serviço</span></div></div>
+        <div className="hs"><div><b>3</b><span>tipos de obra</span></div><div><b>Interna e externa</b><span>pintura completa</span></div><div><b>100%</b><span>garantia do serviço</span></div></div>
       </div></div>
     </section>
   );
