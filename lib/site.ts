@@ -5,7 +5,7 @@ export const PH = "campo a inserir";
 
 export const site = {
   name: "Splash Pinturas",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://campo-a-inserir.com.br", // troque pelo domínio final
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://splash-pinturas.splashpinturas-oficial.workers.dev/", // troque pelo domínio final
   whatsapp: "5511991621079",
   whatsappLabel: "(11) 99162-1079",
   hours: "07h às 16h",
