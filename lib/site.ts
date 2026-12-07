@@ -46,6 +46,6 @@ export const portfolio: { src?: string; alt: string }[] = [
 
 /** Foto ao lado de "Como funciona" (opcional). */
 export const processPhoto: { src?: string; alt: string } = { src: "/portfolio/obra-7.webp", alt: "Obra finalizada pela Splash Pinturas" };
-
+/** **/
 /** Depoimentos: troque pelos reais quando o perfil do Google tiver avaliações. */
 export const reviews: { text?: string; author?: string }[] = [{text: "Excelente serviço! Recomendo!", author: "Maria Silva"}, {text: "Pintura perfeita, muito satisfeita com o resultado.", author: "João Oliveira"}, {text: "Profissionalismo e qualidade no trabalho.", author: "Ana Costa"}];
