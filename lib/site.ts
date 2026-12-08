@@ -18,8 +18,8 @@ export const waLink = (text: string = site.defaultMessage) =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
 
 export const colors = {
-  rosa: "#CC3C79", azul: "#2D7BAC", verde: "#92BF66", vermelho: "#CF4144",
-  laranja: "#CB5139", petroleo: "#1E9591", amarelo: "#DBAF28",
+  rosa: "#fe006a", azul: "#0497f2", verde: "#7ceb0c", vermelho: "#e71216",
+  laranja: "#e8300c", petroleo: "#0be3dc", amarelo: "#f0b70a",
 };
 export const palette = Object.values(colors);
 export const cv = (c: string) => ({ "--c": c }) as CSSProperties;

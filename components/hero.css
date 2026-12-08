@@ -1,0 +1,16 @@
+/* Hero com vídeo de tinta. O vídeo tem fundo branco; o "multiply" faz o branco sumir sobre a cor da página.
+   O mix-blend-mode fica no bloco externo (.hero-media), senão ele não enxerga o fundo da página. */
+.hero{background:var(--bg)}
+.hero-media{position:absolute;z-index:-1;right:-6%;top:0;bottom:0;margin:auto 0;height:fit-content;width:56%;pointer-events:none;mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%)}
+.hero-media video{display:block;width:100%;height:auto}
+.hero-shade{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(247,249,251,.96) 0%,rgba(247,249,251,.82) 40%,rgba(247,249,251,0) 60%)}
+@media (max-width:899px){
+  .hero{flex-direction:column;align-items:stretch}
+  .hero-media{position:relative;z-index:auto;right:auto;top:auto;bottom:auto;height:auto;width:112%;margin:0 -6% 12px}
+  .hero-shade{display:none}
+}
+@media (min-width:900px){.hero .lead{max-width:26em}}
+/* Correção: o cabeçalho estava sem margem lateral no celular (o padding de .bar anulava o de .wrap). */
+.wrap.bar{padding:6px clamp(20px,5vw,40px)}
+/* Correção: o bloco provisório do mapa estourava a largura da tela no celular (some quando o mapa vira um iframe). */
+.shot.map{aspect-ratio:auto;height:clamp(150px,30vw,260px)}
