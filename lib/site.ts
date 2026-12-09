@@ -9,6 +9,7 @@ export const site = {
   whatsapp: "5511991621079",
   whatsappLabel: "(11) 99162-1079",
   hours: "07h às 16h",
+  email: "splashpinturas.oficial@gmail.com",
   address: { street: "Av. Madre Tereza, 285", district: "Nova Cidade", city: "Manaus", state: "AM", zip: "69092-130" },
   mapsLink: "https://www.google.com/maps/search/?api=1&query=Av.+Madre+Tereza+285+Nova+Cidade+Manaus",
   defaultMessage: "Olá, Splash Pinturas! Quero pedir um orçamento de pintura.",
@@ -19,7 +20,7 @@ export const waLink = (text: string = site.defaultMessage) =>
 
 export const colors = {
   rosa: "#fe006a", azul: "#0497f2", verde: "#7ceb0c", vermelho: "#e71216",
-  laranja: "#e8300c", petroleo: "#0be3dc", amarelo: "#f0b70a",
+  laranja: "#e8300c", petroleo: "#0be3dc", amarelo: "#f0b70a", azulescuro: "#0a0af0",
 };
 export const palette = Object.values(colors);
 export const cv = (c: string) => ({ "--c": c }) as CSSProperties;
@@ -33,7 +34,7 @@ export const services = [
   { title: "Obras comerciais e industriais", text: "Pintura de lojas, galpões e estruturas, inclusive tinta automotiva quando necessário." },
 ];
 
-export const paints = ["Tinta látex", "Esmalte", "Sem brilho", "Automotiva", "Grafiato", "Textura", "Massa corrida", "Efeitos decorativos"];
+export const paints = ["Tinta látex", "Esmalte", "Sem brilho", "Automotiva", "Grafiato", "Textura", "Massa corrida", "Massa acrílica", "Efeitos decorativos"];
 
 /**
  * PORTFÓLIO: para trocar um bloco em branco por foto, coloque o arquivo em /public/portfolio

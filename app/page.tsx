@@ -92,6 +92,7 @@ export default function Home() {
           <div className="card" style={cv(colors.azul)}><h3>São Paulo</h3><p> Rua das Margaridas, 94</p><p>Itaquara Parque, Pirapora do Bom Jesus - SP</p><p>CEP 06550-000</p></div>
           <div className="card" style={cv(colors.verde)}><h3>WhatsApp</h3><p>{site.whatsappLabel}</p><p>Resposta rápida pelo WhatsApp</p></div>
           <div className="card" style={cv(colors.amarelo)}><h3>Horário</h3><p>{site.hours}</p><p>Dias de atendimento: Segunda a Sábado</p></div>
+          <div className="card" style={cv(colors.azulescuro)}><h3>Email</h3><p>{site.email}</p><p>Mande sua dúvida pelo email</p></div>
         </div>
         {/* Mapa: quando o endereço estiver confirmado no Google Meu Negócio, troque este bloco por um <iframe> do Google Maps (Compartilhar > Incorporar mapa). */}
         <iframe
