@@ -40,9 +40,14 @@ export const paints = ["Tinta látex", "Esmalte", "Sem brilho", "Automotiva", "G
  * PORTFÓLIO: para trocar um bloco em branco por foto, coloque o arquivo em /public/portfolio
  * (de preferência .webp, até 1600 px de largura) e preencha o "src". Ex.: src: "/portfolio/obra-1.webp"
  */
-export const portfolio: { src?: string; alt: string }[] = [
-  { src: "/portfolio/obra-1.webp", alt: "Obra de pintura 1" }, { src: "/portfolio/obra-2.webp", alt: "Obra de pintura 2" }, { src: "/portfolio/obra-3.webp", alt: "Obra de pintura 3" },
-  { src: "/portfolio/obra-4.webp", alt: "Obra de pintura 4" }, { src: "/portfolio/obra-5.webp", alt: "Obra de pintura 5" }, { src: "/portfolio/obra-6.webp", alt: "Obra de pintura 6" },
+export const portfolio: { src?: string; alt: string; caption?: string }[] = [
+  { src: "/portfolio/obra-1.webp", alt: "Limpeza de piso industrial com lavadora", caption: "Limpeza de Piso" },
+  { src: "/portfolio/obra-2.webp", alt: "Aplicação de tinta azul no piso de um galpão", caption: "Tratamento de Piso" },
+  { src: "/portfolio/obra-3.webp", alt: "Pintura de fachada em altura", caption: "Pintura em Altura" },
+  { src: "/portfolio/obra-4.webp", alt: "Pintura de piso industrial com rolo", caption: "Pintura de Piso Industrial" },
+  { src: "/portfolio/obra-5.webp", alt: "Limpeza pesada com lavadora de alta pressão", caption: "Limpeza Pesada" },
+  { src: "/portfolio/obra-9.webp", alt: "Tinta Epoxi", caption: "Époxi Pintura" },
+  { src: "/portfolio/obra-6.webp", alt: "Acabamento final de piso pintado", caption: "Acabamento Final" },
 ];
 
 /** Foto ao lado de "Como funciona" (opcional). */

@@ -40,7 +40,12 @@ export default function Home() {
       <section className="sec" id="portfolio"><div className="wrap">
         <h2 style={cv(colors.amarelo)}>Trabalhos que falam por nós</h2>
         <p className="intro">Veja como ficam as obras da Splash Pinturas.</p>
-        <div className="pf">{portfolio.map((p, i) => <Photo key={i} src={p.src} alt={p.alt} label="Foto do trabalho" />)}</div>
+        <div className="pf">{portfolio.map((p, i) => (
+          <figure className="fig" key={i} style={cv(palette[i % palette.length])}>
+            <Photo src={p.src} alt={p.alt} label="Foto do trabalho" />
+            {p.caption && <figcaption>{p.caption}</figcaption>}
+          </figure>
+        ))}</div>
       </div></section>
 
       <section className="sec" id="processo" style={{ background: "#fff" }}><div className="wrap two">
