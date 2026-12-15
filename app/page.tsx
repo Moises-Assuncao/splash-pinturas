@@ -84,7 +84,7 @@ export default function Home() {
         <div>
           <h2 style={cv(colors.laranja)}>Peça seu orçamento</h2>
           <p className="intro">Preencha os dados da obra. Ao enviar, abrimos o WhatsApp com tudo preenchido e a equipe responde com o orçamento.</p>
-          <p className="intro" style={{ margin: 0 }}>Resposta rápida pelo WhatsApp: <b>{site.whatsappLabel}</b></p>
+          <p className="intro" style={{ margin: 0 }}>Resposta rápida pelo WhatsApp: <b>{site.whatsappLabel} (92) 99864-6174</b></p>
         </div>
         <QuoteForm />
       </div></section>
@@ -95,7 +95,7 @@ export default function Home() {
         <div className="grid info">
           <div className="card" style={cv(colors.rosa)}><h3>Manaus</h3><p>{a.street}</p><p>{a.district}, {a.city} – {a.state}</p><p>CEP {a.zip}</p></div>
           <div className="card" style={cv(colors.azul)}><h3>São Paulo</h3><p> Rua das Margaridas, 94</p><p>Itaquara Parque, Pirapora do Bom Jesus - SP</p><p>CEP 06550-000</p></div>
-          <div className="card" style={cv(colors.verde)}><h3>WhatsApp</h3><p>{site.whatsappLabel}</p><p>Resposta rápida pelo WhatsApp</p></div>
+          <div className="card" style={cv(colors.verde)}><h3>WhatsApp</h3><p>{site.whatsappLabel}</p><p>(92) 99864-6174</p><p>Resposta rápida pelo WhatsApp</p></div>
           <div className="card" style={cv(colors.amarelo)}><h3>Horário</h3><p>{site.hours}</p><p>Dias de atendimento: Segunda a Sábado</p></div>
           <div className="card" style={cv(colors.azulescuro)}><h3>Email</h3><p>{site.email}</p><p>Mande sua dúvida pelo email</p></div>
         </div>
