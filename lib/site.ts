@@ -6,8 +6,8 @@ export const PH = "100%";
 export const site = {
   name: "Splash Pinturas",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://splashpinturas.com.br", // troque pelo domínio final
-  whatsapp: "5511991621079",
-  whatsappLabel: "(11) 99162-1079",
+  whatsapp: "5592998646174",
+  whatsappLabel: "(92) 99864-6174",
   hours: "07h às 16h",
   email: "splashpinturas.oficial@gmail.com",
   address: { street: "Av. Madre Tereza, 285", district: "Nova Cidade", city: "Manaus", state: "AM", zip: "69092-130" },
